@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  padding: 40px;
+  transition: 0.3s ease;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+.dashboard {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.stat-box {
+  flex: 1;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.stat-box h3 {
+  margin-bottom: 10px;
+}
+
+.notes-wrapper {
+  max-width: 400px;
+}
+
+.notes-wrapper form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.notes-wrapper input {
+  flex: 1;
+  padding: 10px;
+}
+
+.notes-wrapper button {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.notes-wrapper ul {
+  list-style: none;
+}
+
+.notes-wrapper li {
+  background: white;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* DARK MODE */
+
+.dark-mode {
+  background: #1e1e1e;
+  color: white;
+}
+
+.dark-mode .stat-box,
+.dark-mode .notes-wrapper li {
+  background: #2c2c2c;
+}
